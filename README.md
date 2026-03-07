@@ -10,3 +10,8 @@
 - Java, C#, POO y patrones de diseño básicos
 - Oracle, MySQL, MongoDB
 - Linux (Red Hat) administración básica
+
+**Actualmente**
+
+- 4to semestre de Ingeniería de Software con IA en SENATI
+- Curso de Cloud Computing: AWS – Azure – Google Cloud (UNI)
